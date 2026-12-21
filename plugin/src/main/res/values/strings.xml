@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ATAK en galego</string>
+    <string name="app_desc">Traduce ao galego a interface de ATAK: descricións, axustes, avisos e diálogos. Os nomes de ferramentas como Bloodhound ou Geofence mantéñense.</string>
+</resources>
