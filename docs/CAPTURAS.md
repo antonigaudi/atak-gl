@@ -3,7 +3,7 @@
 # Capturas
 
 **ATAK-CIV 4.6.0.5 co plugin atak-gl cargado.**<br>
-Os nomes de ferramentas (Bloodhound, Geofence, Data Packages, Quick Pic…) quedan en inglés a propósito: ver o
+Os nomes de ferramentas (Bloodhound, Geofence, Data Packages, Quick Pic, Rubber Sheet…) quedan en inglés a propósito: ver o
 [glosario](../GLOSARIO.md).
 
 [← Volver ao README](../README.md)
