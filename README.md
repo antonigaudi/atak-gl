@@ -14,7 +14,11 @@ Galego · [🇬🇧 English](README.en.md)
 ![Textos traducidos](https://img.shields.io/badge/textos-3878-555?style=flat-square)
 ![Sen Gradle](https://img.shields.io/badge/compila-sen_Gradle-555?style=flat-square)
 
-[Glosario](GLOSARIO.md) · [Como funciona](#como-funciona) · [Compilar](#compilar) · [Limitacións](#limitacións)
+[Capturas](docs/CAPTURAS.md) · [Glosario](GLOSARIO.md) · [Como funciona](#como-funciona) · [Compilar](#compilar) · [Limitacións](#limitacións)
+
+<img src="docs/img/capturas/ajustes-bloodhound.png" width="100%" alt="Configuración de Bloodhound en ATAK-CIV traducida ao galego por atak-gl">
+
+<img src="docs/img/capturas/menu-herramientas.jpg" width="100%" alt="Menú de ferramentas de ATAK-CIV en galego">
 
 </div>
 
