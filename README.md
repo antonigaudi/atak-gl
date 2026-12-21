@@ -8,7 +8,7 @@ Descricións, configuración, avisos e diálogos en galego. Bloodhound, Geofence
 Galego · [🇬🇧 English](README.en.md)
 
 ![Licenza: GPL-3.0](https://img.shields.io/badge/licenza-GPL--3.0--or--later-blue?style=for-the-badge)
-![Estado: pendente de probar en ATAK](https://img.shields.io/badge/estado-pendente_de_probar-orange?style=for-the-badge)
+![Estado: probado en ATAK 4.6](https://img.shields.io/badge/estado-probado_en_ATAK_4.6-2ea44f?style=for-the-badge)
 
 ![ATAK-CIV 4.6](https://img.shields.io/badge/ATAK--CIV-4.6-6b7d2b?style=flat-square)
 ![Textos traducidos](https://img.shields.io/badge/textos-3878-555?style=flat-square)
@@ -84,8 +84,6 @@ ao castelán de atak-es (`es`, só como referencia) e a galega (`gl`). Cambia o 
 
 ## Limitacións
 
-- **Aínda non se probou en ATAK.** O código é o de atak-es, que si se probou, pero a tradución galega pode ter
-  textos que non caben ou que en contexto se len mal.
 - **Os avisos emerxentes (toasts)** debúxaos Android desde a versión 11, fóra de ATAK, e non se traducen.
 - **O que se debuxa dentro do mapa** non se traduce.
 - Só para **ATAK-CIV 4.6.0.5**. Con outras versións, os textos novos quedan en inglés.
