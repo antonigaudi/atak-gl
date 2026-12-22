@@ -1767,8 +1767,8 @@
   },
   "callforfire_text28": {
    "en": "\nLaser Code: ",
-   "es": " Código láser: ",
-   "gl": "Código láser: "
+   "es": "\nCódigo láser: ",
+   "gl": "\nCódigo láser: "
   },
   "callforfire_text3": {
    "en": "Friendly Mark",
@@ -5452,8 +5452,8 @@
   },
   "gain": {
    "en": "Gain: ",
-   "es": "Ganancia: ",
-   "gl": "Ganancia: "
+   "es": "Subida: ",
+   "gl": "Subida: "
   },
   "gain_1": {
    "en": "Gain",
@@ -5462,8 +5462,8 @@
   },
   "gain_2": {
    "en": "Gain:",
-   "es": "Ganancia:",
-   "gl": "Ganancia:"
+   "es": "Subida:",
+   "gl": "Subida:"
   },
   "gallery_no_items": {
    "en": "No files in gallery…",
@@ -7977,8 +7977,8 @@
   },
   "loss_2": {
    "en": "Loss:",
-   "es": "Pérdida:",
-   "gl": "Perda:"
+   "es": "Bajada:",
+   "gl": "Baixada:"
   },
   "low": {
    "en": "Low",
@@ -9452,8 +9452,8 @@
   },
   "munitions_text6": {
    "en": "Munitions:\n",
-   "es": "Municiones: ",
-   "gl": "Municións:"
+   "es": "Municiones:\n",
+   "gl": "Municións:\n"
   },
   "must_select_emergency_type": {
    "en": "Must select an emergency type first",
@@ -15047,8 +15047,8 @@
   },
   "readout_text3": {
    "en": "Ordnance Requested: \n",
-   "es": "Munición solicitada:  ",
-   "gl": "Munición solicitada:"
+   "es": "Munición solicitada: \n",
+   "gl": "Munición solicitada: \n"
   },
   "really_quit_msg": {
    "en": "Do you want to quit?",
@@ -19685,14 +19685,14 @@
    ],
    "es": [
     "Usuarios TAK",
-    "Aliados",
+    "Aliado",
     "Hostiles",
     "Personalizado",
     "Todos"
    ],
    "gl": [
     "Usuarios TAK",
-    "Aliados",
+    "Aliado",
     "Hostís",
     "Personalizado",
     "Todos"
@@ -19706,13 +19706,13 @@
    ],
    "es": [
     "Entrada",
-    "Salida",
-    "Ambas"
+    "Salir",
+    "Ambos"
    ],
    "gl": [
     "Entrada",
-    "Saída",
-    "Ambas"
+    "Saír",
+    "Ambos"
    ]
   },
   "grid_type_names": {
@@ -20018,13 +20018,13 @@
     "Continua",
     "Interrumpida",
     "No estándar",
-    "Ninguna"
+    "Ninguno"
    ],
    "gl": [
     "Continua",
     "Interrompida",
     "Non estándar",
-    "Ningunha"
+    "Ningún"
    ]
   },
   "self_coord_display_names": {
@@ -20187,5 +20187,14 @@
   "%dm %ds ago": "hai %dm %ds",
   "%ds ago": "hai %ds",
   "Adjust Toolbar Preferences": "Axustar as preferencias da barra de ferramentas"
- }
+ },
+ "preferidos": [
+  "title",
+  "title2",
+  "import_manager",
+  "elevation_tools_title",
+  "video_player_title",
+  "mission_package_name",
+  "civ_fire_tools_title"
+ ]
 }
